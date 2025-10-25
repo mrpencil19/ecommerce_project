@@ -1,0 +1,8 @@
+body{
+    background-color: aquamarine;
+}
+.card-img-top {
+  height: 250px;      
+  object-fit: cover;  
+  border-radius: 8px;
+}
